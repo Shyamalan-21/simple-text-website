@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Site — Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">SimpleSite</a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-ghost">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>A clean, responsive starter website</h1>
+          <p>Minimal, accessible, and easy to customize — perfect for small projects and prototypes.</p>
+          <p class="hero-ctas">
+            <a class="btn" href="#features">Explore Features</a>
+            <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+          </p>
+        </div>
+        <div class="hero-art" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container grid-3">
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Layouts adapt to any screen size with simple CSS grid and flexbox patterns.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible</h3>
+          <p>Clear semantics and focus styles to help all users navigate and interact.</p>
+        </article>
+        <article class="card">
+          <h3>Customizable</h3>
+          <p>Easy-to-edit CSS variables let you change colors and spacing quickly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About This Template</h2>
+        <p>This simple template is intentionally small and opinionated — it provides a clean starting point you can extend to build landing pages, small sites, or prototypes.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="contact-form" action="#" method="post">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Say hello..."></textarea>
+          </label>
+          <p><button class="btn" type="submit">Send</button></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; SimpleSite — Built with HTML & CSS</small>
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

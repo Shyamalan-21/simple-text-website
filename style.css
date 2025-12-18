@@ -1,0 +1,81 @@
+/* SimpleSite — Responsive starter CSS */
+:root{
+  --bg: #0f1724;
+  --card: #0b1220;
+  --muted: #94a3b8;
+  --accent: #4f46e5;
+  --accent-2: #06b6d4;
+  --text: #e6eef8;
+  --radius: 10px;
+  --gap: 1.25rem;
+  --max-width: 1000px;
+  --container-pad: 1.25rem;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg, var(--bg), #071028 85%);
+  color:var(--text);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  width: min(95%, var(--max-width));
+  margin: 0 auto;
+  padding: var(--container-pad) 0;
+}
+
+.site-header{
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;color:var(--text);text-decoration:none}
+.nav a{color:var(--muted);text-decoration:none;margin-left:1rem}
+.nav .btn-ghost{border:1px solid rgba(255,255,255,0.06);padding:0.4rem 0.7rem;border-radius:6px}
+
+.hero{
+  padding:3.5rem 0;
+}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero-content{flex:1}
+.hero h1{font-size:clamp(1.6rem, 3.6vw, 2.4rem);margin:0 0 0.5rem}
+.hero p{margin:0 0 1rem;color:var(--muted)}
+.hero-art{width:300px;height:180px;border-radius:var(--radius);background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 10px 30px rgba(35,20,60,0.45)}
+
+.btn{display:inline-block;background:var(--accent);color:white;padding:0.65rem 1rem;border-radius:8px;text-decoration:none;font-weight:600}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+
+.section{padding:2.5rem 0}
+.section.alt{background:rgba(255,255,255,0.02);border-top:1px solid rgba(255,255,255,0.02)}
+
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));padding:1.25rem;border-radius:12px}
+.card h3{margin-top:0}
+
+.contact-form{display:grid;gap:0.75rem;max-width:520px}
+.contact-form label{display:block;font-size:0.9rem;color:var(--muted)}
+.contact-form input, .contact-form textarea{width:100%;padding:0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text)}
+.contact-form button{margin-top:0.5rem}
+
+.site-footer{border-top:1px solid rgba(255,255,255,0.04);padding:1rem 0;margin-top:2rem}
+.site-footer .container{display:flex;align-items:center;justify-content:space-between}
+.footer-nav a{color:var(--muted);text-decoration:none;margin-left:1rem}
+
+/* Focus outlines */
+a:focus, button:focus, input:focus, textarea:focus{outline:3px solid rgba(79,70,229,0.22);outline-offset:2px}
+
+/* Responsive */
+@media (max-width:800px){
+  .hero-inner{flex-direction:column-reverse}
+  .hero-art{width:100%;height:160px}
+  .site-header .container{flex-direction:column;align-items:flex-start;gap:0.75rem}
+}
+
+/* Small touches */
+small{color:var(--muted)}
+
+/* End */
